@@ -1,46 +1,44 @@
-![Datoso](https://github.com/laromicas/datoso/blob/master/bearlogo.png)
+![Datoso](https://github.com/laromicas/datoso/blob/master/bearlogo.png?raw=true)
 
-# Datoso Seed Lostlevel
+# Datoso Seed Lost Level Archive
 
-Datoso is a WIP Python command line tool to download and organize your Dat Roms.
-As today the tool supports dat-omatic, redump, and translated-english dats.
-It merges all the dats in a tree folder structure thought to use with Emulators rather than dats.
-The dat file format must be compatible with [ROMVault](https://www.romvault.com/).
+[Datoso](https://github.com/laromicas/datoso) is a Python command line tool that downloads DAT files and organizes
+them into a [ROMVault](https://www.romvault.com/)-compatible DatRoot.
+This seed adds the [Lost Level Archive](https://github.com/televandalist/lost-level-archive) DATs.
 
-Datoso base is a scaffold for new plugins for datoso.
+## What it fetches
+
+Lost Level Archive gives a home to verified dumps that have no No-Intro or Redump DAT: homebrew, bootlegs, hacks,
+translations, undubs, betas, demos, prototypes and odd extractions, mostly from RetroAchievements' hash database.
+
+The seed downloads the repository and processes:
+
+- `DATs`: the main DATs, one per system.
+- `Extra/Lost Level Archive Extras`: the extras DATs.
+
+`Legacy DATs` and `Header Files` are downloaded too, but not processed.
 
 ## Installation
 
-Datoso requires python 3.11+.
+Requires Python 3.11+. Use pip (a virtual environment is recommended):
 
-Use pip (recommended to use a virtual environment):
-
-``` bash
-# Install datoso base (doesn't do much without real plugins)
-pip install datoso_seed_lostlevel
-
+```bash
+pip install datoso-seed-lostlevel
+pip install "datoso[lostlevel]"   # same, through datoso's extras (also in "datoso[all]")
 ```
 
 ## Usage
 
-Check [Datoso](https://github.com/laromicas/datoso) for usage.
-
-
-## Developing a seed
-
-Clone this repository and execute init.sh
-``` bash
-$ git clone https://github.com/laromicas/datoso_seed_lostlevel
-
-$ cd datoso_seed_lostlevel
-$ ./init.sh [new_name]   #e.g. ./init.sh newnointro
-
+```bash
+datoso lostlevel --fetch --process   # or -f -p
+datoso lostlevel -h                  # every option
 ```
-This creates a new folder with the name `datoso_seed_newnointro` with a scaffold to begin.
+
+See [Datoso](https://github.com/laromicas/datoso) for configuration and the other commands.
 
 ## TODO
 
--   Tests
+- Tests
 
 ## Contributing
 
