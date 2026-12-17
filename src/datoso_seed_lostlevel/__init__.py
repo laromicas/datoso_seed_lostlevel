@@ -2,5 +2,7 @@
 __all__ = ['__author__', '__description__', '__version__']
 __version__ = '1.3.0'
 __author__ = 'Lacides Miranda'
-__description__ = 'Seed Plugin scaffold for Datoso'
+__description__ = (
+    'Lost Level Archive DATs: homebrew, hacks, translations, prototypes and other dumps not in No-Intro or Redump.'
+)
 __prefix__ = 'lostlevel'
