@@ -1,0 +1,541 @@
+{
+ "source": "Extra/Lost Level Archive Extras",
+ "generated": {
+  "datoso": "2.0.0b2",
+  "date": "2026-12-22",
+  "systems_sha1": "151268ec01150452105a4dc24cec9d9b02317983",
+  "settings": {
+   "GENERAL": {
+    "UnionCharacter": "-",
+    "Overwrite": "false"
+   },
+   "PREFIXES": {
+    "Arcade": "Arcade",
+    "Audio": "Other/Audio",
+    "Book": "Other/Book",
+    "Calculator": "Other/Calculator",
+    "Computer": "Computer",
+    "Console": "Consoles",
+    "Handheld": "Consoles",
+    "PDA": "Mobile",
+    "Phone": "Mobile",
+    "Source Code": "Other/Source Code",
+    "Video": "Other/Video",
+    "Mobile": "Mobile",
+    "Manuals": "Other/Manuals",
+    "BIOS Images": "Other/BIOS Images",
+    "Web": "Web",
+    "Flash": "Web"
+   }
+  }
+ },
+ "dats": [
+  {
+   "file": "001e - Lost Level Archive - Sega - Mega Drive - Genesis (Extras) (v20260515).xml",
+   "kind": "file",
+   "class": "LostLevelExtraDat",
+   "header": {
+    "id": "001E",
+    "name": "001E - Lost Level Archive - Sega - Mega Drive - Genesis (Extras)",
+    "description": "Sega - Mega Drive - Genesis (Extras)",
+    "version": "v20260515",
+    "author": "televandalist",
+    "homepage": "Lost Level Archive",
+    "url": "https://www.github.com/televandalist/lost-level-archive"
+   },
+   "name": "001E - Lost Level Archive - Sega - Mega Drive - Genesis (Extras)",
+   "seed": "lostlevel",
+   "date": "20260515",
+   "version": null,
+   "expected": {
+    "path": "Consoles/Sega/Mega Drive - Genesis/Lost Level/Extras",
+    "target": "Consoles/Sega/Mega Drive - Genesis/Lost Level/Extras/001e - Lost Level Archive - Sega - Mega Drive - Genesis (Extras) (v20260515).xml"
+   }
+  },
+  {
+   "file": "003e - Lost Level Archive - Nintendo - Super Famicom - SNES (Extras) (v20260403).xml",
+   "kind": "file",
+   "class": "LostLevelExtraDat",
+   "header": {
+    "id": "003E",
+    "name": "003E - Lost Level Archive - Nintendo - Super Famicom - SNES (Extras)",
+    "description": "Nintendo - Super Famicom - SNES (Extras)",
+    "version": "v20260403",
+    "author": "televandalist",
+    "homepage": "Lost Level Archive",
+    "url": "https://www.github.com/televandalist/lost-level-archive"
+   },
+   "name": "003E - Lost Level Archive - Nintendo - Super Famicom - SNES (Extras)",
+   "seed": "lostlevel",
+   "date": "20260403",
+   "version": null,
+   "expected": {
+    "path": "Consoles/Nintendo/Super Nintendo Entertainment System/Lost Level/Extras",
+    "target": "Consoles/Nintendo/Super Nintendo Entertainment System/Lost Level/Extras/003e - Lost Level Archive - Nintendo - Super Famicom - SNES (Extras) (v20260403).xml"
+   }
+  },
+  {
+   "file": "004e - Lost Level Archive - Nintendo - Game Boy (Extras) (v20260611).xml",
+   "kind": "file",
+   "class": "LostLevelExtraDat",
+   "header": {
+    "id": "004E",
+    "name": "004E - Lost Level Archive - Nintendo - Game Boy (Extras)",
+    "description": "Nintendo - Game Boy (Extras)",
+    "version": "v20260611",
+    "author": "televandalist",
+    "homepage": "Lost Level Archive",
+    "url": "https://www.github.com/televandalist/lost-level-archive"
+   },
+   "name": "004E - Lost Level Archive - Nintendo - Game Boy (Extras)",
+   "seed": "lostlevel",
+   "date": "20260611",
+   "version": null,
+   "expected": {
+    "path": "Consoles/Nintendo/Game Boy/Lost Level/Extras",
+    "target": "Consoles/Nintendo/Game Boy/Lost Level/Extras/004e - Lost Level Archive - Nintendo - Game Boy (Extras) (v20260611).xml"
+   }
+  },
+  {
+   "file": "005e - Lost Level Archive - Nintendo - Game Boy Advance (Extras) (v20260403).xml",
+   "kind": "file",
+   "class": "LostLevelExtraDat",
+   "header": {
+    "id": "005E",
+    "name": "005E - Lost Level Archive - Nintendo - Game Boy Advance (Extras)",
+    "description": "Nintendo - Game Boy Advance (Extras)",
+    "version": "v20260403",
+    "author": "televandalist",
+    "homepage": "Lost Level Archive",
+    "url": "https://www.github.com/televandalist/lost-level-archive"
+   },
+   "name": "005E - Lost Level Archive - Nintendo - Game Boy Advance (Extras)",
+   "seed": "lostlevel",
+   "date": "20260403",
+   "version": null,
+   "expected": {
+    "path": "Consoles/Nintendo/Game Boy Advance/Lost Level/Extras",
+    "target": "Consoles/Nintendo/Game Boy Advance/Lost Level/Extras/005e - Lost Level Archive - Nintendo - Game Boy Advance (Extras) (v20260403).xml"
+   }
+  },
+  {
+   "file": "006e - Lost Level Archive - Nintendo - Game Boy Color (Extras) (v20260611).xml",
+   "kind": "file",
+   "class": "LostLevelExtraDat",
+   "header": {
+    "id": "006E",
+    "name": "006E - Lost Level Archive - Nintendo - Game Boy Color (Extras)",
+    "description": "Nintendo - Game Boy Color (Extras)",
+    "version": "v20260611",
+    "author": "televandalist",
+    "homepage": "Lost Level Archive",
+    "url": "https://www.github.com/televandalist/lost-level-archive"
+   },
+   "name": "006E - Lost Level Archive - Nintendo - Game Boy Color (Extras)",
+   "seed": "lostlevel",
+   "date": "20260611",
+   "version": null,
+   "expected": {
+    "path": "Consoles/Nintendo/Game Boy Color/Lost Level/Extras",
+    "target": "Consoles/Nintendo/Game Boy Color/Lost Level/Extras/006e - Lost Level Archive - Nintendo - Game Boy Color (Extras) (v20260611).xml"
+   }
+  },
+  {
+   "file": "007e - Lost Level Archive - Nintendo - Famicom - NES (Extras) (v20250424).xml",
+   "kind": "file",
+   "class": "LostLevelExtraDat",
+   "header": {
+    "id": "007E",
+    "name": "007E - Lost Level Archive - Nintendo - Famicom - NES (Extras)",
+    "description": "Nintendo - Famicom - NES (Extras)",
+    "version": "v20250424",
+    "author": "televandalist",
+    "homepage": "Lost Level Archive",
+    "url": "https://www.github.com/televandalist/lost-level-archive"
+   },
+   "name": "007E - Lost Level Archive - Nintendo - Famicom - NES (Extras)",
+   "seed": "lostlevel",
+   "date": "20250424",
+   "version": null,
+   "expected": {
+    "path": "Consoles/Nintendo/Nintendo Entertainment System/Lost Level/Extras",
+    "target": "Consoles/Nintendo/Nintendo Entertainment System/Lost Level/Extras/007e - Lost Level Archive - Nintendo - Famicom - NES (Extras) (v20250424).xml"
+   }
+  },
+  {
+   "file": "011e - Lost Level Archive - Sega - Master System (Extras) (v20250424).xml",
+   "kind": "file",
+   "class": "LostLevelExtraDat",
+   "header": {
+    "id": "011E",
+    "name": "011E - Lost Level Archive - Sega - Master System (Extras)",
+    "description": "Sega - Master System (Extras)",
+    "version": "v20250424",
+    "author": "televandalist",
+    "homepage": "Lost Level Archive",
+    "url": "https://www.github.com/televandalist/lost-level-archive"
+   },
+   "name": "011E - Lost Level Archive - Sega - Master System (Extras)",
+   "seed": "lostlevel",
+   "date": "20250424",
+   "version": null,
+   "expected": {
+    "path": "Consoles/Sega/Master System - Mark III/Lost Level/Extras",
+    "target": "Consoles/Sega/Master System - Mark III/Lost Level/Extras/011e - Lost Level Archive - Sega - Master System (Extras) (v20250424).xml"
+   }
+  },
+  {
+   "file": "012e - Lost Level Archive - Sony - PlayStation (Extras) (v20251112).xml",
+   "kind": "file",
+   "class": "LostLevelExtraDat",
+   "header": {
+    "id": "012E",
+    "name": "012E - Lost Level Archive - Sony - PlayStation (Extras)",
+    "description": "Sony - PlayStation (Extras)",
+    "version": "v20251112",
+    "author": "televandalist",
+    "homepage": "Lost Level Archive",
+    "url": "https://www.github.com/televandalist/lost-level-archive"
+   },
+   "name": "012E - Lost Level Archive - Sony - PlayStation (Extras)",
+   "seed": "lostlevel",
+   "date": "20251112",
+   "version": null,
+   "expected": {
+    "path": "Consoles/Sony/PlayStation/Lost Level/Extras",
+    "target": "Consoles/Sony/PlayStation/Lost Level/Extras/012e - Lost Level Archive - Sony - PlayStation (Extras) (v20251112).xml"
+   }
+  },
+  {
+   "file": "016e - Lost Level Archive - Nintendo - GameCube (Extras) (v20260214).xml",
+   "kind": "file",
+   "class": "LostLevelExtraDat",
+   "header": {
+    "id": "016E",
+    "name": "016E - Lost Level Archive - Nintendo - GameCube (Extras)",
+    "description": "Nintendo - GameCube (Extras)",
+    "version": "v20260214",
+    "author": "televandalist",
+    "homepage": "Lost Level Archive",
+    "url": "https://www.github.com/televandalist/lost-level-archive"
+   },
+   "name": "016E - Lost Level Archive - Nintendo - GameCube (Extras)",
+   "seed": "lostlevel",
+   "date": "20260214",
+   "version": null,
+   "expected": {
+    "path": "Consoles/Nintendo/GameCube/Lost Level/Extras",
+    "target": "Consoles/Nintendo/GameCube/Lost Level/Extras/016e - Lost Level Archive - Nintendo - GameCube (Extras) (v20260214).xml"
+   }
+  },
+  {
+   "file": "025e - Lost Level Archive - Atari - 2600 (Extras) (v20260102).xml",
+   "kind": "file",
+   "class": "LostLevelExtraDat",
+   "header": {
+    "id": "025E",
+    "name": "025E - Lost Level Archive - Atari - 2600 (Extras)",
+    "description": "Atari - 2600 (Extras)",
+    "version": "v20260102",
+    "author": "televandalist",
+    "homepage": "Lost Level Archive",
+    "url": "https://www.github.com/televandalist/lost-level-archive"
+   },
+   "name": "025E - Lost Level Archive - Atari - 2600 (Extras)",
+   "seed": "lostlevel",
+   "date": "20260102",
+   "version": null,
+   "expected": {
+    "path": "Consoles/Atari/2600/Lost Level/Extras",
+    "target": "Consoles/Atari/2600/Lost Level/Extras/025e - Lost Level Archive - Atari - 2600 (Extras) (v20260102).xml"
+   }
+  },
+  {
+   "file": "026e - Lost Level Archive - Microsoft - DOS (Extras) (v20260627).xml",
+   "kind": "file",
+   "class": "LostLevelExtraDat",
+   "header": {
+    "id": "026E",
+    "name": "026E - Lost Level Archive - Microsoft - DOS (Extras)",
+    "description": "Microsoft - DOS (Extras)",
+    "version": "v20260627",
+    "author": "televandalist",
+    "homepage": "Lost Level Archive",
+    "url": "https://www.github.com/televandalist/lost-level-archive",
+    "secondary_url": "https://github.com/PureDOS/DAT"
+   },
+   "name": "026E - Lost Level Archive - Microsoft - DOS (Extras)",
+   "seed": "lostlevel",
+   "date": "20260627",
+   "version": null,
+   "expected": {
+    "path": "Computer/IBM/PC and Compatibles/Lost Level/DOS/Extras",
+    "target": "Computer/IBM/PC and Compatibles/Lost Level/DOS/Extras/026e - Lost Level Archive - Microsoft - DOS (Extras) (v20260627).xml"
+   }
+  },
+  {
+   "file": "029e - Lost Level Archive - Microsoft - MSX (Extras) (v20251031).xml",
+   "kind": "file",
+   "class": "LostLevelExtraDat",
+   "header": {
+    "id": "029E",
+    "name": "029E - Lost Level Archive - Microsoft - MSX (Extras)",
+    "description": "Microsoft - MSX (Extras)",
+    "version": "v20260403",
+    "author": "televandalist",
+    "homepage": "Lost Level Archive",
+    "url": "https://www.github.com/televandalist/lost-level-archive"
+   },
+   "name": "029E - Lost Level Archive - Microsoft - MSX (Extras)",
+   "seed": "lostlevel",
+   "date": "20260403",
+   "version": null,
+   "expected": {
+    "path": "Computer/Microsoft/MSX/Lost Level/Extras",
+    "target": "Computer/Microsoft/MSX/Lost Level/Extras/029e - Lost Level Archive - Microsoft - MSX (Extras) (v20251031).xml"
+   }
+  },
+  {
+   "file": "037e - Lost Level Archive - Amstrad - CPC (Extras) (v20260109).xml",
+   "kind": "file",
+   "class": "LostLevelExtraDat",
+   "header": {
+    "id": "037E",
+    "name": "037E - Lost Level Archive - Amstrad - CPC (Extras)",
+    "description": "Amstrad - CPC (Extras)",
+    "version": "v20260109",
+    "author": "televandalist",
+    "homepage": "Lost Level Archive",
+    "url": "https://www.github.com/televandalist/lost-level-archive"
+   },
+   "name": "037E - Lost Level Archive - Amstrad - CPC (Extras)",
+   "seed": "lostlevel",
+   "date": "20260109",
+   "version": null,
+   "expected": {
+    "path": "Computer/Amstrad/CPC/Lost Level/Extras",
+    "target": "Computer/Amstrad/CPC/Lost Level/Extras/037e - Lost Level Archive - Amstrad - CPC (Extras) (v20260109).xml"
+   }
+  },
+  {
+   "file": "039E - Lost Level Archive - Sega - Saturn (Extras) (v20261120).xml",
+   "kind": "file",
+   "class": "LostLevelExtraDat",
+   "header": {
+    "id": "039E",
+    "name": "039E - Lost Level Archive - Sega - Saturn (Extras)",
+    "description": "Sega - Saturn (Extras)",
+    "version": "v20261120",
+    "author": "televandalist",
+    "homepage": "Lost Level Archive",
+    "url": "https://www.github.com/televandalist/lost-level-archive"
+   },
+   "name": "039E - Lost Level Archive - Sega - Saturn (Extras)",
+   "seed": "lostlevel",
+   "date": "20261120",
+   "version": null,
+   "expected": {
+    "path": "Consoles/Sega/Saturn/Lost Level/Extras",
+    "target": "Consoles/Sega/Saturn/Lost Level/Extras/039E - Lost Level Archive - Sega - Saturn (Extras) (v20261120).xml"
+   }
+  },
+  {
+   "file": "040e - Lost Level Archive - Sega - Dreamcast (Extras) (v20251212).xml",
+   "kind": "file",
+   "class": "LostLevelExtraDat",
+   "header": {
+    "id": "040E",
+    "name": "040E - Lost Level Archive - Sega - Dreamcast (Extras)",
+    "description": "Sega - Dreamcast (Extras)",
+    "version": "v20251212",
+    "author": "televandalist",
+    "homepage": "Lost Level Archive",
+    "url": "https://www.github.com/televandalist/lost-level-archive"
+   },
+   "name": "040E - Lost Level Archive - Sega - Dreamcast (Extras)",
+   "seed": "lostlevel",
+   "date": "20251212",
+   "version": null,
+   "expected": {
+    "path": "Consoles/Sega/Dreamcast/Lost Level/Extras",
+    "target": "Consoles/Sega/Dreamcast/Lost Level/Extras/040e - Lost Level Archive - Sega - Dreamcast (Extras) (v20251212).xml"
+   }
+  },
+  {
+   "file": "041e - Lost Level Archive - Sony - PlayStation Portable (Extras) (v20260102).xml",
+   "kind": "file",
+   "class": "LostLevelExtraDat",
+   "header": {
+    "id": "012E",
+    "name": "012E - Lost Level Archive - Sony - PlayStation Portable (Extras)",
+    "description": "Sony - PlayStation Portable (Extras)",
+    "version": "v20260102",
+    "author": "televandalist",
+    "homepage": "Lost Level Archive",
+    "url": "https://www.github.com/televandalist/lost-level-archive"
+   },
+   "name": "012E - Lost Level Archive - Sony - PlayStation Portable (Extras)",
+   "seed": "lostlevel",
+   "date": "20260102",
+   "version": null,
+   "expected": {
+    "path": "Consoles/Sony/PlayStation Portable/Lost Level/Extras",
+    "target": "Consoles/Sony/PlayStation Portable/Lost Level/Extras/041e - Lost Level Archive - Sony - PlayStation Portable (Extras) (v20260102).xml"
+   }
+  },
+  {
+   "file": "044e - Lost Level Archive - Coleco - ColecoVision (Extras) (v20260102).xml",
+   "kind": "file",
+   "class": "LostLevelExtraDat",
+   "header": {
+    "id": "044E",
+    "name": "044E - Lost Level Archive - Coleco - ColecoVision (Extras)",
+    "description": "Coleco - ColecoVision (Extras)",
+    "version": "v20260102",
+    "author": "televandalist",
+    "homepage": "Lost Level Archive",
+    "url": "https://www.github.com/televandalist/lost-level-archive"
+   },
+   "name": "044E - Lost Level Archive - Coleco - ColecoVision (Extras)",
+   "seed": "lostlevel",
+   "date": "20260102",
+   "version": null,
+   "expected": {
+    "path": "Consoles/Coleco/ColecoVision/Lost Level/Extras",
+    "target": "Consoles/Coleco/ColecoVision/Lost Level/Extras/044e - Lost Level Archive - Coleco - ColecoVision (Extras) (v20260102).xml"
+   }
+  },
+  {
+   "file": "045e - Lost Level Archive - Mattel - Intellivision (Extras) (v20250424).xml",
+   "kind": "file",
+   "class": "LostLevelExtraDat",
+   "header": {
+    "id": "045E",
+    "name": "045E - Lost Level Archive - Mattel - Intellivision (Extras)",
+    "description": "Mattel - Intellivision (Extras)",
+    "version": "v20250424",
+    "author": "televandalist",
+    "homepage": "Lost Level Archive",
+    "url": "https://www.github.com/televandalist/lost-level-archive"
+   },
+   "name": "045E - Lost Level Archive - Mattel - Intellivision (Extras)",
+   "seed": "lostlevel",
+   "date": "20250424",
+   "version": null,
+   "expected": {
+    "path": "Consoles/Mattel/Intellivision/Lost Level/Extras",
+    "target": "Consoles/Mattel/Intellivision/Lost Level/Extras/045e - Lost Level Archive - Mattel - Intellivision (Extras) (v20250424).xml"
+   }
+  },
+  {
+   "file": "046e - Lost Level Archive - GCE - Vectrex (Extras) (v20250424).xml",
+   "kind": "file",
+   "class": "LostLevelExtraDat",
+   "header": {
+    "id": "046E",
+    "name": "046E - Lost Level Archive - GCE - Vectrex (Extras)",
+    "description": "GCE - Vectrex (Extras)",
+    "version": "v20250424",
+    "author": "televandalist",
+    "homepage": "Lost Level Archive",
+    "url": "https://www.github.com/televandalist/lost-level-archive"
+   },
+   "name": "046E - Lost Level Archive - GCE - Vectrex (Extras)",
+   "seed": "lostlevel",
+   "date": "20250424",
+   "version": null,
+   "expected": {
+    "path": "Consoles/GCE/Vectrex/Lost Level/Extras",
+    "target": "Consoles/GCE/Vectrex/Lost Level/Extras/046e - Lost Level Archive - GCE - Vectrex (Extras) (v20250424).xml"
+   }
+  },
+  {
+   "file": "047e - Lost Level Archive - NEC - PC-8801 (Extras) (v20250424).xml",
+   "kind": "file",
+   "class": "LostLevelExtraDat",
+   "header": {
+    "id": "047E",
+    "name": "047E - Lost Level Archive - NEC - PC-8801 (Extras)",
+    "description": "NEC - PC-8801 (Extras)",
+    "version": "v20250424",
+    "author": "televandalist",
+    "homepage": "Lost Level Archive",
+    "url": "https://www.github.com/televandalist/lost-level-archive"
+   },
+   "name": "047E - Lost Level Archive - NEC - PC-8801 (Extras)",
+   "seed": "lostlevel",
+   "date": "20250424",
+   "version": null,
+   "expected": {
+    "path": "Computer/NEC/PC-88 series/Lost Level/Extras",
+    "target": "Computer/NEC/PC-88 series/Lost Level/Extras/047e - Lost Level Archive - NEC - PC-8801 (Extras) (v20250424).xml"
+   }
+  },
+  {
+   "file": "051e - Lost Level Archive - Atari - 7800 (Extras) (v20260119).xml",
+   "kind": "file",
+   "class": "LostLevelExtraDat",
+   "header": {
+    "id": "051E",
+    "name": "051E - Lost Level Archive - Atari - 7800 (Extras)",
+    "description": "Atari - 7800 (Extras)",
+    "version": "v20260119",
+    "author": "televandalist",
+    "homepage": "Lost Level Archive",
+    "url": "https://www.github.com/televandalist/lost-level-archive"
+   },
+   "name": "051E - Lost Level Archive - Atari - 7800 (Extras)",
+   "seed": "lostlevel",
+   "date": "20260119",
+   "version": null,
+   "expected": {
+    "path": "Consoles/Atari/7800/Lost Level/Extras",
+    "target": "Consoles/Atari/7800/Lost Level/Extras/051e - Lost Level Archive - Atari - 7800 (Extras) (v20260119).xml"
+   }
+  },
+  {
+   "file": "071e - Lost Level Archive - Arduboy (Extras) (v20251231).xml",
+   "kind": "file",
+   "class": "LostLevelExtraDat",
+   "header": {
+    "id": "071E",
+    "name": "071E - Lost Level Archive - Arduboy Inc. - Arduboy (Extras)",
+    "description": "Arduboy Inc. - Arduboy (Extras)",
+    "version": "v20251231",
+    "author": "televandalist",
+    "homepage": "Lost Level Archive",
+    "url": "https://www.github.com/televandalist/lost-level-archive"
+   },
+   "name": "071E - Lost Level Archive - Arduboy Inc. - Arduboy (Extras)",
+   "seed": "lostlevel",
+   "date": "20251231",
+   "version": null,
+   "expected": {
+    "path": "Consoles/Arduboy Inc/Arduboy/Lost Level/Extras",
+    "target": "Consoles/Arduboy Inc/Arduboy/Lost Level/Extras/071e - Lost Level Archive - Arduboy (Extras) (v20251231).xml"
+   }
+  },
+  {
+   "file": "076E - Lost Level Archive - NEC - PC Engine CD - TurboGrafx-CD (Extras) (v20261123).xml",
+   "kind": "file",
+   "class": "LostLevelExtraDat",
+   "header": {
+    "id": "076E",
+    "name": "076E - Lost Level Archive - NEC - PC Engine CD - TurboGrafx-CD (Extras)",
+    "description": "NEC - PC Engine CD - TurboGrafx-CD (Extras)",
+    "version": "v20261123",
+    "author": "televandalist",
+    "homepage": "Lost Level Archive",
+    "url": "https://www.github.com/televandalist/lost-level-archive"
+   },
+   "name": "076E - Lost Level Archive - NEC - PC Engine CD - TurboGrafx-CD (Extras)",
+   "seed": "lostlevel",
+   "date": "20261123",
+   "version": null,
+   "expected": {
+    "path": "Consoles/NEC/PC Engine CD & TurboGrafx CD/Lost Level/Extras",
+    "target": "Consoles/NEC/PC Engine CD & TurboGrafx CD/Lost Level/Extras/076E - Lost Level Archive - NEC - PC Engine CD - TurboGrafx-CD (Extras) (v20261123).xml"
+   }
+  }
+ ]
+}
