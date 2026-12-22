@@ -1,0 +1,17 @@
+{
+ "seed": "lostlevel",
+ "captured": "2026-12-22",
+ "notes": "The repository archive, with a few DATs of each folder, each cut to its first games.",
+ "responses": [
+  {
+   "url": "https://github.com/televandalist/lost-level-archive/archive/refs/heads/main.zip",
+   "status": 200,
+   "headers": {
+    "content-disposition": "attachment; filename=lost-level-archive-main.zip",
+    "Content-Type": "application/zip",
+    "ETag": "\"a129b678fec3732340e9da014ee2248c3d68c6665abea9c03fdec6ffd4949fef\""
+   },
+   "body": "files/lost-level-archive-main.zip"
+  }
+ ]
+}
